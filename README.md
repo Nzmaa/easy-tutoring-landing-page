@@ -1,2 +1,2 @@
 # easy-tutoring-landing-page
-Landing Page Dari Website "Eas Tutoing" yaitu situs belajar online gratis
+Landing Page Dari Website "Easy Tutoring" yaitu situs belajar online gratis
